@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "value": "LogLoom：HarmonyOS 7 ArkUI 示例",
+      "name": "module_desc"
+    },
+    {
+      "value": "LogLoom 示例",
+      "name": "EntryAbility_desc"
+    },
+    {
+      "value": "LogLoom",
+      "name": "EntryAbility_label"
+    }
+  ]
+}
